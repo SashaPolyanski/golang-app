@@ -11,3 +11,7 @@ services:
     volumes:
       - ./out/pgdata:/var/lib/postgresql/data
     restart: always
+  pg-migrate:
+    image: migrate/migrate:v4.20.1
+    volumes:
+      - ./migrations:/migrations
